@@ -4,7 +4,5 @@ Proyecto: SmartFeedback AI
 Evidencia: GA7-220501096-AA3-EV01
 Aprendices: Andrey Esteban Cano Puerta y Maria Fernanda Munera
 
-Pegue aquí el enlace del repositorio de GitHub después de publicarlo.
-
-Ejemplo:
+Enlace:
 https://github.com/EstebanQuito69/SMARTFEEDBACK_AI_AA3_EV01
