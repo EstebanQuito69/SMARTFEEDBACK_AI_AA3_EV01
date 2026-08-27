@@ -1,0 +1,33 @@
+EVIDENCIA GA7-220501096-AA3-EV01
+CODIFICACIÓN DE MÓDULOS DEL SOFTWARE STAND-ALONE, WEB Y MÓVIL
+
+Proyecto: SmartFeedback AI
+Tipo de solución: Web
+Framework principal: React
+Backend: Node.js + Express
+
+Módulo implementado:
+Análisis de comentarios de clientes.
+
+Funcionalidades:
+1. Registrar nombre del cliente y comentario.
+2. Analizar el comentario.
+3. Clasificar el sentimiento como Positivo, Negativo o Neutral.
+4. Consultar comentarios registrados.
+5. Visualizar indicadores de cantidad total y distribución por sentimiento.
+
+Relación con el proyecto:
+El módulo corresponde al núcleo funcional de SmartFeedback AI, cuyo objetivo es recopilar y analizar comentarios de clientes para apoyar la toma de decisiones.
+
+Buenas prácticas aplicadas:
+- Componentización en React.
+- Separación de rutas, controladores y servicios en el backend.
+- Validación de datos de entrada.
+- Comentarios en el código para explicar decisiones relevantes.
+- Nombres descriptivos para variables y funciones.
+- Uso de async/await para operaciones asíncronas.
+- Control básico de errores.
+- Archivo .gitignore para evitar subir dependencias y archivos temporales.
+
+Nota:
+El clasificador incluido es demostrativo y basado en palabras clave. La arquitectura deja separado el servicio de análisis para permitir posteriormente su sustitución por un modelo de NLP/IA.

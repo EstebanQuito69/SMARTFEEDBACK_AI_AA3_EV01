@@ -1,0 +1,14 @@
+{
+  "name": "smartfeedback-ai-backend",
+  "version": "1.0.0",
+  "description": "API del modulo de analisis de comentarios de SmartFeedback AI",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  }
+}
