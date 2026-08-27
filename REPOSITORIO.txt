@@ -7,4 +7,4 @@ Aprendiz: Andrey Esteban Cano Puerta
 Pegue aquí el enlace del repositorio de GitHub después de publicarlo.
 
 Ejemplo:
-https://github.com/USUARIO/SMARTFEEDBACK_AI_AA3_EV01
+https://github.com/EstebanQuito69/SMARTFEEDBACK_AI_AA3_EV01
